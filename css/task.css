@@ -1,0 +1,20 @@
+.test-text {
+    background-color: #23b2eb;
+}
+
+.animate-button {
+    background-color: #007bff;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: all 0.4s ease;
+
+}
+
+
+.animate-button:hover {
+    transition: 0.4s ease-in-out;
+    border-color: black;
+    border-style: dotted
+}
