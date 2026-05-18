@@ -1,6 +1,5 @@
 const NewText = document.querySelector(".test-text")
-NewText.prepend("Привет, мир! Меня зовут Паша")
-//добавление стилей
+NewText.insertAdjacentHTML("afterbegin", "Привет, <b>мир</b>! Меня зовут <i>Паша</i>");
 NewText.style.color = 'blue';
 NewText.style.background = '#23b2eb';
 NewText.style.fontSize = '24px';
@@ -32,6 +31,15 @@ link.style.textDecoration = 'none';
 link.style.borderRadius = '10vh ';        
 link.style.fontFamily = 'sans-serif';
 link.style.fontWeight = 'bold';
+
+
+
+const startBtn = document.getElementById('start-btn');
+
+
+startBtn.addEventListener('click', () => {
+    balloon.style.bottom = '220px';
+});
 
 
 

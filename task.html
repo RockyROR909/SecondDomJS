@@ -1,26 +1,43 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>ZADANIE DOM</title>
-    <link rel="stylesheet" href="css/task.css">
-    <script defer src="js/task.js"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ZADANIE DOM</title>
+  <link rel="stylesheet" href="css/task.css">
+  <script defer src="js/task.js"></script>
 </head>
 <body>
-    <p class="test-text"></p>
+  <p class="test-text"></p>
 
-    <form>
- 
-  <input type="email" id="email" placeholder="Введите email">
-  
+  <form>
 
-  <label>
+    <input type="email" id="email" placeholder="Введите email">
+
+
+
     <input type="checkbox" id="remember"> Запомнить меня
-  </label>
-  
- 
-  <button type="submit" id="btn">Отправить</button>
-</form>
+
+
+
+    <button type="submit" id="btn">Отправить</button>
+  </form>
+
+  <section>
+
+    <div id="task3-container"></div>
+  </section>
+
+
+  <div class="animation-container">
+    <svg id="balloon" width="60" height="110" viewBox="0 0 60 110">
+      <line x1="30" y1="55" x2="30" y2="110" stroke="red" stroke-width="1.5" />
+      <ellipse cx="30" cy="30" rx="20" ry="25" fill="red" />
+      <polygon points="30,52 26,58 34,58" fill="red" />
+    </svg>
+  </div>
+
+  <button id="start-btn">Пуск</button>
+
 </body>
 </html>
